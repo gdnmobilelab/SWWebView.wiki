@@ -10,6 +10,10 @@ If you're manually maintaining caching code in your app, you could use this inst
 
 Your web site might not be a Progressive Web App yet, but the reasons not to make one are getting smaller and smaller. All the worker JavaScript you write for your app can be used on your web site too, bringing things like offline availability to a broader collection of users. In future versions, SWWebView will also handle notifications just like the web platform does, adding even more functionality you'll be able to port over.
 
+### More capable interactives
+
+If you are in news and willing in indulge hyperbole: interactive features have historically been limited to what is possible in the browser - for example, having to wait until WebGL was implemented before being able to interesting 3D work. Things like the Notification API and Presentation API open up a lot of possibilities for interactive, and the intention is that SWWebView will eventually provide them. A whole new generation of interactives!
+
 # Why would I not want to add this to my app?
 
 Webviews are particularly suited to news content because, at their heart, news articles are documents. And web browsers were originally a tool for viewing documents. But if your app has a lot more *doing* than *reading* - forms, games, that sort of thing, you may well be better off with something like React Native. 
